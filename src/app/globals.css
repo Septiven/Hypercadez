@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  /* The whole site uses three flat colours. */
+  --color-*: initial;
+  --color-ink: #0a0a0a;
+  --color-paper: #ffffff;
+  --color-gold: #f7b801;
+
+  --shadow-hard-sm: 3px 3px 0 var(--color-ink);
+  --shadow-hard: 6px 6px 0 var(--color-ink);
+  --shadow-hard-lg: 10px 10px 0 var(--color-ink);
+
+  --animate-pop: pop 160ms ease-out;
+
+  @keyframes pop {
+    from {
+      transform: scale(0.6);
+    }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-archivo), sans-serif;
+}
+
+@utility display {
+  font-stretch: 125%;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+@layer base {
+  /* A white ring inside a black one shows up on gold, white and black alike. */
+  :focus-visible {
+    outline: 4px solid var(--color-ink);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--color-paper);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

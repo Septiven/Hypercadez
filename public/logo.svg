@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 72">
+  <path fill="#0a0a0a" d="M0 0h386v72H0z" />
+  <g transform="translate(12 12)">
+    <path fill="#0a0a0a" d="M0 0h48v48H0z" />
+    <path fill="#f7b801" d="M4 4h40v40H4z" />
+    <path fill="#0a0a0a" d="M10 10h9v12h11v-1h2.5v-3h4v3H39v18h-9v-9H19v9h-9z" />
+    <circle cx="34.5" cy="13" r="6" fill="#0a0a0a" />
+  </g>
+  <path fill="#f7b801" d="M76 32h24v7h-24zM76 18h8v35h-8zM92 18h8v35h-8zM106 32h24v7h-24zM106 18h8v21h-8zM114 32h8v21h-8zM122 18h8v21h-8zM136 18h24v7h-24zM136 32h24v7h-24zM136 18h8v35h-8zM152 18h8v21h-8zM166 18h24v7h-24zM166 32h24v7h-24zM166 46h24v7h-24zM166 18h8v35h-8zM196 18h24v7h-24zM196 32h16v7h-16zM196 18h8v35h-8zM212 18h8v14h-8zM212 39h8v14h-8zM226 18h24v7h-24zM226 46h24v7h-24zM226 18h8v35h-8zM256 18h24v7h-24zM256 32h24v7h-24zM256 18h8v35h-8zM272 18h8v35h-8zM286 18h16v7h-16zM286 46h16v7h-16zM286 18h8v35h-8zM302 25h8v21h-8zM316 18h24v7h-24zM316 32h24v7h-24zM316 46h24v7h-24zM316 18h8v35h-8z" />
+  <path fill="#fff" d="M346 18h24v11l-12 17h12v7h-24V43l13-18h-13z" />
+</svg>
